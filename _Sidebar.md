@@ -1,19 +1,19 @@
 **Wiki**
 
-* [Home] (https://github.com/mariohramirez/Impuls/wiki)
+* [Home](https://github.com/mariohramirez/Impuls/wiki)
 
-*** Metodología
+**Metodología**
 
-* [Requisito funcionales] (https://github.com/mariohramirez/Impuls/wiki)
+* [Requisito funcionales](https://github.com/mariohramirez/Impuls/wiki)
 
-* [Requisito no funcionales] (https://github.com/mariohramirez/Impuls/wiki)
+* [Requisito no funcionales](https://github.com/mariohramirez/Impuls/wiki)
 
-* [Historias de usuario Y Casos de uso] (https://github.com/mariohramirez/Impuls/wiki)
+* [Historias de usuario Y Casos de uso](https://github.com/mariohramirez/Impuls/wiki)
 
-*** Arquitectura y diseño
+**Arquitectura y diseño**
 
-* [Arquitectura del sistema] (https://github.com/mariohramirez/Impuls/wiki)
+* [Arquitectura del sistema](https://github.com/mariohramirez/Impuls/wiki)
 
-* [Diseño de la base de datos] (https://github.com/mariohramirez/Impuls/wiki)
+* [Diseño de la base de datos](https://github.com/mariohramirez/Impuls/wiki)
 
-* [Diseño UI/UX] (https://github.com/mariohramirez/Impuls/wiki)
+* [Diseño UI/UX](https://github.com/mariohramirez/Impuls/wiki)
