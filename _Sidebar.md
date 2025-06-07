@@ -1,10 +1,10 @@
 **Wiki**
 
-* [Home](https://github.com/mariohramirez/Impuls/wiki)
+* [Impuls](https://github.com/mariohramirez/Impuls/wiki)
 
 **Metodología**
 
-* [Requisito funcionales](https://github.com/mariohramirez/Impuls/wiki)
+* [Requisito funcionales][(https://github.com/mariohramirez/Impuls/wiki)](https://github.com/mariohramirez/Impuls/wiki/Requisitos-funcionales)
 
 * [Requisito no funcionales](https://github.com/mariohramirez/Impuls/wiki)
 
