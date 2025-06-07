@@ -4,7 +4,7 @@
 
 **Metodología**
 
-* [Requisito funcionales][(https://github.com/mariohramirez/Impuls/wiki)](https://github.com/mariohramirez/Impuls/wiki/Requisitos-funcionales)
+* [Requisito funcionales](https://github.com/mariohramirez/Impuls/wiki/Requisitos-funcionales)
 
 * [Requisito no funcionales](https://github.com/mariohramirez/Impuls/wiki)
 
