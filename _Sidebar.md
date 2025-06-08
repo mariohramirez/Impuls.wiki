@@ -16,4 +16,4 @@
 
 * [Diseño de la base de datos](https://github.com/mariohramirez/Impuls/wiki/Dise%C3%B1o-de-la-base-de-datos)
 
-* [Diseño UI/UX](https://github.com/mariohramirez/Impuls/wiki)
+* [Diseño UI/UX](https://github.com/mariohramirez/Impuls/wiki/Dise%C3%B1o-UI-UX)
