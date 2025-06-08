@@ -6,10 +6,6 @@
 
 * [Requisitos funcionales](https://github.com/mariohramirez/Impuls/wiki/Requisitos-funcionales)
 
-* [Requisitos no funcionales](https://github.com/mariohramirez/Impuls/wiki)
-
-* [Historias de usuario y casos de uso](https://github.com/mariohramirez/Impuls/wiki)
-
 **Arquitectura y diseño**
 
 * [Arquitectura del sistema](https://github.com/mariohramirez/Impuls/wiki/Arquitectura-del-sistema)
