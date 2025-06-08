@@ -2,7 +2,7 @@
 
 * [Impuls](https://github.com/mariohramirez/Impuls/wiki)
 
-**Metodología**
+**Planeación**
 
 * [Requisito funcionales](https://github.com/mariohramirez/Impuls/wiki/Requisitos-funcionales)
 
