@@ -4,9 +4,9 @@
 
 **Planeación**
 
-* [Requisito funcionales](https://github.com/mariohramirez/Impuls/wiki/Requisitos-funcionales)
+* [Requisitos funcionales](https://github.com/mariohramirez/Impuls/wiki/Requisitos-funcionales)
 
-* [Requisito no funcionales](https://github.com/mariohramirez/Impuls/wiki)
+* [Requisitos no funcionales](https://github.com/mariohramirez/Impuls/wiki)
 
 * [Historias de usuario Y Casos de uso](https://github.com/mariohramirez/Impuls/wiki)
 
