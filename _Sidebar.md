@@ -8,7 +8,7 @@
 
 * [Requisitos no funcionales](https://github.com/mariohramirez/Impuls/wiki)
 
-* [Historias de usuario Y Casos de uso](https://github.com/mariohramirez/Impuls/wiki)
+* [Historias de usuario y casos de uso](https://github.com/mariohramirez/Impuls/wiki)
 
 **Arquitectura y diseño**
 
