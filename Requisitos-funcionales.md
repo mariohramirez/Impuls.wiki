@@ -10,6 +10,7 @@ Con el fin de diseñar de la mejor forma, se han definido los siguientes requisi
 
 * **Notificación:** Definen alertas y mensajes del sistema
 
+* **Funcionalidad interna:** Definen verificaciones que debe realizar el sistema ante alguna operación
 
 # Módulo de ususarios
 
@@ -50,3 +51,17 @@ Con el fin de diseñar de la mejor forma, se han definido los siguientes requisi
 | **RF-NOT-01**           | **Notificación**          | Confirmación de publicación | Notificar al organizador por correo cuando un evento se publica exitosamente. |
 
 # Módulo de novedades
+
+| **Código de requisito** | **Tipo de funcionalidad** | **Funcionalidad**           | **Descripción**                                                               |
+|-------------------------|---------------------------|-----------------------------|-------------------------------------------------------------------------------|
+| **RF-INF-01**           | **Información**           | Información de la novedad         | Ver la información contenida en la novedad                                                   |
+| **RF-INF-02**           | **Información**           | Panel de novedades            | Listar las novedades creadas por el autor                    |
+| **RF-INF-03**           | **Información**           | Comentarios     | Ver comentarios realizados en la novedad                                                              |
+| **RF-ACC-01**           | **Acción**                | Crear novedad                | Ingresar detalles de la novedad y guardarlo como borrador                        |
+| **RF-ACC-02**           | **Acción**                | Publicar novedad             | Cambiar el estado de la novedad                                        |
+| **RF-ACC-03**           | **Acción**                | Editar/Eliminar novedad             | Modificar o eliminar novedades                                                  |
+| **RF-ACC-04**           | **Acción**                | Publicar comentario             | Publicar un comentario en la novedad                                                  |
+| **RF-ACC-05**           | **Acción**                | Editar/Eliminar comentario            | Modificar o eliminar comentarios                                                  |
+| **RF-SIN-01**           | **Sincronización**        | Actualización de búsqueda   | Sincronizar novedades publicadas para la indexación inmediata                   |
+| **RF-NOT-01**           | **Notificación**          | Confirmación de publicación | Notificar al autor por correo cuando una novedad se publica exitosamente. |
+| **RF-NOT-02**           | **Notificación**          | Notificación de comentario nuevo | Notificar al autor cuando un usuario ha realizado un comentario |
