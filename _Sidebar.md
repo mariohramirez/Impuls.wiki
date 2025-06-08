@@ -12,7 +12,7 @@
 
 **Arquitectura y diseño**
 
-* [Arquitectura del sistema](https://github.com/mariohramirez/Impuls/wiki)
+* [Arquitectura del sistema](https://github.com/mariohramirez/Impuls/wiki/Arquitectura-del-sistema)
 
 * [Diseño de la base de datos](https://github.com/mariohramirez/Impuls/wiki)
 
