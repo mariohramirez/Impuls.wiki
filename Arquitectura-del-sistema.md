@@ -16,3 +16,13 @@ El diagrama de guía para la arquitectura es el siguiente:
 | <img src="https://github.com/mariohramirez/Impuls/blob/e4edc2135df4ec199d8ce79948f1e38fa66a2328/Im%C3%A1genes%20Wiki/Logos/MySQL.png" alt="Mysql" style="width:10%; height:auto;">                                                                                                                                                          | **MySQL**                | Gestor de base de datos, con la finalidad de almacenar y gestionar datos.                                                                                               |
 | <img src="https://github.com/mariohramirez/Impuls/blob/0a017f774b26eb92d4fd412b89d2b2cd56ea009d/Im%C3%A1genes%20Wiki/Logos/kafka.svg" alt="Alt Text" style="width:10%; height:auto;">                                                                                                                                                           | **Kafka**                | Plataforma de código abierto que permite el procesamiento de datos en tiempo real. En el proyecto se usa para gestionar la transmisión de eventos entre microservicios. |
 | <img src="https://github.com/mariohramirez/Impuls/blob/0a017f774b26eb92d4fd412b89d2b2cd56ea009d/Im%C3%A1genes%20Wiki/Logos/Git_icon.png" alt="Mysql" style="width:10%; height:auto;">                                                                                                                                                          | **Git**                | Sistema de control de versiones, permitiendo la facilidad a la hora de hacer cambios en el código y tener trazabilidad de los mismos.                                                                                               |
+
+# Fuentes imágenes usadas
+
+* <a href="https://www.flaticon.com/free-icons/cellphone" title="cellphone icons">Cellphone icons created by Pop Vectors - Flaticon</a>
+* <a href="https://www.flaticon.com/free-icons/computer" title="computer icons">Computer icons created by Freepik - Flaticon</a>
+* <a href="https://www.flaticon.com/free-icons/computer" title="computer icons">Computer icons created by Vectors Market - Flaticon</a>
+* <a href="https://www.flaticon.com/free-icons/tablet" title="tablet icons">Tablet icons created by DinosoftLabs - Flaticon</a>
+* <a href="https://www.flaticon.com/free-icons/user" title="user icons">User icons created by Freepik - Flaticon</a>
+* <a href="https://www.flaticon.com/free-icons/database" title="database icons">Database icons created by srip - Flaticon</a>
+* <a href="https://www.flaticon.com/free-icons/mysql" title="mysql icons">Mysql icons created by pocike - Flaticon</a>
